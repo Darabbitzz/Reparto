@@ -1,79 +1,79 @@
 {
   "schema": 1,
-  "generado": "2026-12-05T14:13:30Z",
-  "cierreDe": "2026-12-05",
+  "generado": "2026-12-07T16:52:29Z",
+  "cierreDe": "2026-12-07",
   "monedaBase": "EUR",
   "fx": {
-    "USD": 0.9248,
-    "GBP": 1.1987,
-    "fecha": "2026-12-04"
+    "USD": 0.92,
+    "GBP": 1.1953,
+    "fecha": "2026-12-07"
   },
   "precios": {
     "IE00B4L5Y983": {
       "simbolo": "SWDA.MI",
       "nombre": "iShares Core MSCI World UCITS ETF",
-      "precio": 129.66,
+      "precio": 127.75,
       "moneda": "EUR",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "yahoo",
-      "cierreAnterior": 130.93,
-      "variacionPct": -0.97
+      "cierreAnterior": 129.66,
+      "variacionPct": -1.47
     },
     "IE00B53SZB19": {
       "simbolo": "SXRV.DE",
       "nombre": "iShares NASDAQ 100 UCITS ETF (Acc)",
-      "precio": 1433.6,
+      "precio": 1397.4,
       "moneda": "EUR",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "yahoo",
-      "cierreAnterior": 1469.8,
-      "variacionPct": -2.46
+      "cierreAnterior": 1433.6,
+      "variacionPct": -2.53
     },
     "IE00B4ND3602": {
       "simbolo": "PPFB.DE",
       "nombre": "iShares Physical Gold ETC",
-      "precio": 67.13,
+      "precio": 67.06,
       "moneda": "EUR",
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "yahoo",
-      "cierreAnterior": 67.2,
+      "cierreAnterior": 67.13,
       "variacionPct": -0.1
     },
     "act_btc": {
       "simbolo": "bitcoin",
       "nombre": "Bitcoin",
-      "precio": 39724.93,
+      "precio": 43768.57,
       "moneda": "EUR",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 41886.41,
-      "variacionPct": -5.16
+      "cierreAnterior": 42881.07,
+      "variacionPct": 2.07
     },
     "act_eth": {
       "simbolo": "ethereum",
       "nombre": "Ethereum",
-      "precio": 1210.28,
+      "precio": 1338.38,
       "moneda": "EUR",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1303.9,
-      "variacionPct": -7.18
+      "cierreAnterior": 1322.64,
+      "variacionPct": 1.19
     },
     "act_steth": {
       "simbolo": "staked-ether",
       "nombre": "Lido stETH",
-      "precio": 1204.12,
+      "precio": 1335.5,
       "moneda": "EUR",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-07",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1298.18,
-      "variacionPct": -7.25
+      "cierreAnterior": 1317.69,
+      "variacionPct": 1.35
     }
   },
   "historico": {
