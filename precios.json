@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generado": "2026-12-24T12:20:07Z",
-  "cierreDe": "2026-12-24",
+  "generado": "2026-12-25T12:05:05Z",
+  "cierreDe": "2026-12-25",
   "monedaBase": "EUR",
   "fx": {
-    "USD": 0.935,
-    "GBP": 1.195,
-    "fecha": "2026-12-24"
+    "USD": 0.9332,
+    "GBP": 1.1956,
+    "fecha": "2026-12-25"
   },
   "precios": {
     "IE00B4L5Y983": {
@@ -45,35 +45,35 @@
     "act_btc": {
       "simbolo": "bitcoin",
       "nombre": "Bitcoin",
-      "precio": 45155.9,
+      "precio": 46950.56,
       "moneda": "EUR",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 44041.03,
-      "variacionPct": 2.53
+      "cierreAnterior": 45939.47,
+      "variacionPct": 2.2
     },
     "act_eth": {
       "simbolo": "ethereum",
       "nombre": "Ethereum",
-      "precio": 1461.83,
+      "precio": 1503.1,
       "moneda": "EUR",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1428.27,
-      "variacionPct": 2.35
+      "cierreAnterior": 1457.16,
+      "variacionPct": 3.15
     },
     "act_steth": {
       "simbolo": "staked-ether",
       "nombre": "Lido stETH",
-      "precio": 1460.89,
+      "precio": 1502.01,
       "moneda": "EUR",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1426.59,
-      "variacionPct": 2.4
+      "cierreAnterior": 1456.48,
+      "variacionPct": 3.13
     }
   },
   "historico": {
