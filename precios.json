@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "generado": "2026-12-30T12:44:26Z",
-  "cierreDe": "2026-12-30",
+  "generado": "2026-12-31T12:59:17Z",
+  "cierreDe": "2026-12-31",
   "monedaBase": "EUR",
   "fx": {
-    "USD": 0.9424,
-    "GBP": 1.1981,
-    "fecha": "2026-12-30"
+    "USD": 0.9442,
+    "GBP": 1.2006,
+    "fecha": "2026-12-31"
   },
   "precios": {
     "IE00B4L5Y983": {
       "simbolo": "SWDA.MI",
       "nombre": "iShares Core MSCI World UCITS ETF",
-      "precio": 133.29,
+      "precio": 132.61,
       "moneda": "EUR",
       "fecha": "2026-12-30",
       "estado": "ok",
       "fuente": "yahoo",
       "cierreAnterior": 132.65,
-      "variacionPct": 0.48
+      "variacionPct": -0.03
     },
     "IE00B53SZB19": {
       "simbolo": "SXRV.DE",
       "nombre": "iShares NASDAQ 100 UCITS ETF (Acc)",
-      "precio": 1512.8,
+      "precio": 1514.4,
       "moneda": "EUR",
       "fecha": "2026-12-30",
       "estado": "ok",
       "fuente": "yahoo",
       "cierreAnterior": 1504.8,
-      "variacionPct": 0.53
+      "variacionPct": 0.64
     },
     "IE00B4ND3602": {
       "simbolo": "PPFB.DE",
@@ -45,36 +45,35 @@
     "act_btc": {
       "simbolo": "bitcoin",
       "nombre": "Bitcoin",
-      "precio": 45805.6,
+      "precio": 48069.73,
       "moneda": "EUR",
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 45203.04,
-      "variacionPct": 1.33
+      "cierreAnterior": 47146.87,
+      "variacionPct": 1.96
     },
     "act_eth": {
       "simbolo": "ethereum",
       "nombre": "Ethereum",
-      "precio": 1484.68,
+      "precio": 1545.46,
       "moneda": "EUR",
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1445.85,
-      "variacionPct": 2.69
+      "cierreAnterior": 1505.67,
+      "variacionPct": 2.64
     },
     "act_steth": {
       "simbolo": "staked-ether",
       "nombre": "Lido stETH",
-      "precio": 1447.83,
+      "precio": 1543.39,
       "moneda": "EUR",
-      "fecha": "2026-12-29",
-      "estado": "stale",
+      "fecha": "2026-12-31",
+      "estado": "ok",
       "fuente": "coingecko",
-      "cierreAnterior": 1472.55,
-      "variacionPct": -1.68,
-      "motivo": "fuente no respondió; se conserva último precio bueno"
+      "cierreAnterior": 1504.41,
+      "variacionPct": 2.59
     }
   },
   "historico": {
